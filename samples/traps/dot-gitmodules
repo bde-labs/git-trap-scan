@@ -1,0 +1,10 @@
+[submodule "one"]
+    path = -one
+    url = -oProxyCommand=sh x
+[submodule "two"]
+    path = vendor/two
+    url = ext::sh -c x
+    update = !sh x
+[submodule "../escape"]
+    path = ../outside
+    url = file:///srv/two.git

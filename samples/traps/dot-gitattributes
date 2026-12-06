@@ -1,0 +1,3 @@
+*.txt filter=x
+*.bin filter=lfs
+*.md conflict-marker-size=2147483647
