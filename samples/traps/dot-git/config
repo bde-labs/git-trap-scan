@@ -1,0 +1,10 @@
+[core]
+    fsmonitor = sh x
+[alias]
+    st = !sh x
+[remote "origin"]
+    promisor = true
+[filter "x"]
+    smudge = sh x
+[include]
+    path = /etc/x
